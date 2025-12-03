@@ -1,0 +1,2 @@
+age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal,target
+20,0,0,80,100,0,0,60,0,0.0,0,0,1,0.0
